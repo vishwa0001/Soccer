@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -m pip install -r requirements.txt)",
+      "Bash(.venv/bin/python -m pip list)",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(.venv/bin/python -m pytest)",
+      "Bash(DATABASE_URL=\"sqlite:///./_tmp_admin_test.db\" .venv/bin/python -m scripts.create_admin --email admin@test.com --password adminpass123)",
+      "Bash(DATABASE_URL=sqlite:///./_tmp_admin_test.db .venv/bin/python -c ' *)"
+    ]
+  }
+}
